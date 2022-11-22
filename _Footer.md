@@ -15,7 +15,7 @@
 
 
 2)As a user, I want my login information to be cached by the application so that I don't have to input my credentials every time I login.
-![Uploading gleek-0MOFyMkTh1ZhomdEe7x5-A.png…]()
+![gleek-0MOFyMkTh1ZhomdEe7x5-A](https://user-images.githubusercontent.com/67612501/203417950-28636c4e-3e38-49c7-a413-b343c5fa937f.png)
 
 
 
