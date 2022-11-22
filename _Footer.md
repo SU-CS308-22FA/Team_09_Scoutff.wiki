@@ -1,9 +1,9 @@
 # Members
 
 * Erhan Bölükbaş(c) 26576
-* Ekin Nalbantoğlu
+* Ekin Nalbantoğlu 28054 
 * Hakan Körpe 26397
-* Utku Alkan
+* Utku Alkan 27760
 
 # UML Diagrams
 
