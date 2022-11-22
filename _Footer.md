@@ -13,10 +13,16 @@
 
 ## Hakan Körpe
 
-1
+1)As a user, when registering email and password validation errors are displayed so I can have more secure and appropriate account.
+
+
 <img width="549" alt="Screenshot 2022-11-22 at 23 10 19" src="https://user-images.githubusercontent.com/87916084/203415806-c685b98d-c4cf-41a3-b0a1-caced4fb73c4.png">
 
-2
+2.As a user, I want to be able to move between tabs with a generic navigation bar so that I can reach tabs faster and easier.
+
+
 <img width="589" alt="Screenshot 2022-11-22 at 23 28 14" src="https://user-images.githubusercontent.com/87916084/203415838-e3e689cf-da50-4603-a082-f0a1f8f17fb4.png">
+
+
 
 ## Utku
