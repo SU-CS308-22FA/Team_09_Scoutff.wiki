@@ -44,3 +44,5 @@ As a user, I want to be able to fill complaint forms about statistics of the pla
 
 2)
 As a guest, I want to be able to access leaderboards and statistics without registering, so that I won't lose time if I am not going to use any login benefit.
+
+![second](https://user-images.githubusercontent.com/105226705/203421878-29f8800c-b779-4d6f-8506-b73d19bb99d5.jpg)
