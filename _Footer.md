@@ -36,3 +36,11 @@
 
 
 ## Utku
+
+1)
+As a user, I want to be able to fill complaint forms about statistics of the players, so that I can be beneficial to TFF community by fixing an error.
+
+![first](https://user-images.githubusercontent.com/105226705/203418779-7d159ca4-4af1-46e5-a028-55ead4353a32.jpg)
+
+2)
+As a guest, I want to be able to access leaderboards and statistics without registering, so that I won't lose time if I am not going to use any login benefit.
