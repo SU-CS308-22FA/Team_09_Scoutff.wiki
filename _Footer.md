@@ -10,10 +10,12 @@
 ## Erhan
 
 1)After I register, I receive email for confirming the email account. If I click verify button I can login with my credentials after with using that email.
+![gleek-X-0rI50f98dS7brxevr_fg](https://user-images.githubusercontent.com/67612501/203417615-2592a723-7c6d-4a55-986f-02f493355bba.png)
 
 
 
 2)As a user, I want my login information to be cached by the application so that I don't have to input my credentials every time I login.
+![Uploading gleek-0MOFyMkTh1ZhomdEe7x5-A.png…]()
 
 
 
