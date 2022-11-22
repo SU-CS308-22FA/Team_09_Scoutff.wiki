@@ -9,6 +9,14 @@
 
 ## Erhan
 
+1)After I register, I receive email for confirming the email account. If I click verify button I can login with my credentials after with using that email.
+
+
+
+2)As a user, I want my login information to be cached by the application so that I don't have to input my credentials every time I login.
+
+
+
 ## Ekin
 
 ## Hakan Körpe
