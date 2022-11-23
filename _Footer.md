@@ -47,6 +47,5 @@ As a user, I want to be able to fill complaint forms about statistics of the pla
 ![first](https://user-images.githubusercontent.com/105226705/203418779-7d159ca4-4af1-46e5-a028-55ead4353a32.jpg)
 
 2)
-As a guest, I want to be able to access leaderboards and statistics without registering, so that I won't lose time if I am not going to use any login benefit.
-
-![second](https://user-images.githubusercontent.com/105226705/203421878-29f8800c-b779-4d6f-8506-b73d19bb99d5.jpg)
+As a user, I want to be able to see some basic leaderboards, to feel more knowledgeable about the league.
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/115348037/203470588-de97685c-da73-4315-8924-f616cd1588cf.png)
