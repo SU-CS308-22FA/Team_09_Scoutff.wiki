@@ -23,7 +23,8 @@
 1)As a user, I want to be able to see some basic leaderboards, to feel more knowledgeable about the league.
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/115348037/203470588-de97685c-da73-4315-8924-f616cd1588cf.png)
 2)As a user, I want to be able to reset my forgotten password via email verification, so that I can still access my account even if I forgot my password
-![Untitled Diagram-Page-2](https://user-images.githubusercontent.com/115348037/203472163-27f2d944-086e-4f5d-964a-cd69c9db6c69.png)
+![Başlıksız Diyagram-Page-2 drawio](https://user-images.githubusercontent.com/115348037/203545663-29797d4e-e740-4990-a544-9631677aaf64.png)
+
 
 ## Hakan Körpe
 
