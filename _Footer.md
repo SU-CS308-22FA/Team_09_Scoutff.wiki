@@ -19,7 +19,10 @@
 
 
 
-## Ekin
+## Ekin Nalbantoglu
+1)As a user, I want to be able to see some basic leaderboards, to feel more knowledgeable about the league.
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/115348037/203470588-de97685c-da73-4315-8924-f616cd1588cf.png)
+
 
 ## Hakan Körpe
 
