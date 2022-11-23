@@ -48,7 +48,8 @@ As a user, I want to be able to fill complaint forms about statistics of the pla
 
 2)
 As a user, I want to be able to see some basic leaderboards, to feel more knowledgeable about the league.
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/115348037/203470588-de97685c-da73-4315-8924-f616cd1588cf.png)
+
+UML is on Ekin's part
 
 3)
 As a guest, I want to be able to access leaderboards and statistics without registering, so that I won't lose time if I am not going to use any login benefit.
